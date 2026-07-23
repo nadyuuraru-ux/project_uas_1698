@@ -12,7 +12,7 @@ fitur utama :
 6. menyimpan data dan keluar
 
 cara menjalankan:
-1. buka folder project_UAS_1698 di VS code
+1. buka folder project_uas_1698 di VS code
 2. jalankan terminal dan tulis pertintahnya : dart run bin/main.dart
 
 di program asli dengan inputan anda akan bisa melakukan input secara manual.
